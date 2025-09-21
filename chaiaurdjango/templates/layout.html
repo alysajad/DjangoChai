@@ -1,0 +1,22 @@
+{% load static tailwind_tags %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>
+        {% block title %}Default Title{% endblock %}
+    </title>
+    <link rel="stylesheet" href="{% static 'css/dist/styles.css' %}"> <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="{% static 'style.css' %}"> <!-- Custom CSS -->
+    {% tailwind_css %}
+</head>
+<body>
+    <nav>this is a navbar</nav>
+    {% block content %}
+    {% endblock %}
+</body>
+</html>
